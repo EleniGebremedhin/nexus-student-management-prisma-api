@@ -7,3 +7,9 @@ generated/
 coverage/
 *.log
 .DS_Store
+
+/generated/prisma
+/.agents/
+/.claude/
+/.windsurf/
+/skills-lock.json
